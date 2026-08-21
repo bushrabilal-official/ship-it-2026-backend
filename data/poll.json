@@ -1,0 +1,27 @@
+[
+  {
+    "id": "edge-rendering",
+    "topic": "Rendering at the Edge: RSC in Production",
+    "votes": 0
+  },
+  {
+    "id": "communities",
+    "topic": "Building Communities That Ship",
+    "votes": 0
+  },
+  {
+    "id": "postgres",
+    "topic": "Postgres for People Who Hate Databases",
+    "votes": 0
+  },
+  {
+    "id": "auth",
+    "topic": "Auth Is Not a Feature, It's a Liability",
+    "votes": 0
+  },
+  {
+    "id": "scaling",
+    "topic": "Scaling to 10M Requests on a Startup Budget",
+    "votes": 0
+  }
+]
